@@ -1,0 +1,10 @@
+names:
+- cardboard
+- glass
+- metal
+- paper
+- plastic
+- tarsh
+nc: 6
+train: C:\Users\hp\Downloads\PROJECT\waste_dataset\train\images
+val: C:\Users\hp\Downloads\PROJECT\waste_dataset\val\images
